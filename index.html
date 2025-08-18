@@ -3,219 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name | Electrical Engineer</title>
-  <meta name="description" content="Portfolio showcasing engineering projects." />
-  <meta name="author" content="Your Name" />
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <title>Website Coming Soon</title>
   <style>
     body {
       margin: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f9f9f9;
-      color: #222;
-    }
-
-    header {
-      background-color: #001f3f;
-      color: white;
-      padding: 3rem 1rem 2rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      font-size: 1.1rem;
-      margin: 0;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 3rem auto;
-      padding: 0 1rem;
-    }
-
-    .section-title {
-      font-size: 1.8rem;
-      margin-bottom: 1rem;
-      color: #001f3f;
-      border-bottom: 2px solid #001f3f;
-      padding-bottom: 0.5rem;
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .project-card {
-      background-color: white;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-      padding: 1rem;
-      cursor: pointer;
-      transition: transform 0.2s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-4px);
-    }
-
-    .project-card h3 {
-      margin-top: 0;
-      margin-bottom: 0.3rem;
-      font-size: 1.2rem;
-    }
-
-    .overlay {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw;
       height: 100vh;
-      background-color: rgba(0,0,0,0.85);
-      color: white;
-      display: none;
+      display: flex;
       justify-content: center;
-      align-items: flex-start;
-      overflow-y: auto;
-      padding: 2rem;
-      z-index: 1000;
-    }
-
-    .overlay-content {
-      background: #fff;
-      color: #222;
-      max-width: 800px;
-      width: 100%;
-      border-radius: 8px;
-      padding: 2rem;
-      position: relative;
-    }
-
-    .overlay-content h2, .overlay-content h3 {
-      color: #001f3f;
-    }
-
-    .overlay-close {
-      position: absolute;
-      top: 1rem;
-      right: 1.5rem;
-      background: none;
-      border: none;
-      font-size: 1.5rem;
-      cursor: pointer;
-    }
-
-    model-viewer {
-      width: 100%;
-      height: 400px;
-      background-color: #eaeaea;
-      border-radius: 8px;
-      margin-top: 1rem;
-    }
-
-    footer {
+      align-items: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: white;
       text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      padding: 2rem;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .footer {
       font-size: 0.9rem;
-      color: #666;
-      margin: 3rem auto 2rem;
+      color: #ccc;
+      margin-top: 2rem;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>Electrical Engineer | Embedded Systems | Hardware Design</p>
-  </header>
-
   <div class="container">
-    <div class="section-title">Projects</div>
-    <div class="projects-grid">
-      <div class="project-card" data-project="spectrum">
-        <h3>Spectrum Analyzer</h3>
-        <p>FFT-based analyzer with STM32 + 3D CAD enclosure</p>
-      </div>
-      <div class="project-card" data-project="motor">
-        <h3>Motor Controller PCB</h3>
-        <p>Custom PCB and firmware for BLDC motors</p>
-      </div>
-      <!-- Add more cards as needed -->
-    </div>
-
-    <div class="section-title" style="margin-top: 4rem;">Contact</div>
-    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
-    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
-    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+    <h1>🚧 Website Under Construction 🚧</h1>
+    <p>Thanks for visiting! This portfolio is not ready yet, but will be launching soon.</p>
   </div>
-
-  <footer>
-    &copy; 2025 Your Name. All rights reserved.
-  </footer>
-
-  <div class="overlay" id="projectOverlay">
-    <div class="overlay-content" id="overlayContent">
-      <button class="overlay-close" onclick="closeOverlay()">&times;</button>
-      <div id="projectDetail"></div>
-    </div>
-  </div>
-
-  <script>
-    const projectData = {
-      spectrum: `
-        <h2>Spectrum Analyzer</h2>
-        <p>This spectrum analyzer project uses an FFT algorithm on an embedded microcontroller to provide real-time frequency spectrum data. It features a display interface, analog front end, and USB communication.</p>
-
-        <h3>Technical Details</h3>
-        <ul>
-          <li>Microcontroller: STM32F4 series</li>
-          <li>ADC Sampling Rate: 48 kHz</li>
-          <li>Display: 2.4" TFT LCD</li>
-          <li>Enclosure: Custom-designed for 3D printing or CNC machining</li>
-        </ul>
-
-        <h3>3D CAD Preview</h3>
-        <model-viewer 
-          src="spectrum-analyzer-cad.glb" 
-          alt="3D CAD model of the Spectrum Analyzer"
-          auto-rotate
-          camera-controls
-          ar
-          ar-modes="webxr scene-viewer quick-look">
-        </model-viewer>
-        <p><small>You can rotate, zoom, and inspect the 3D model of the enclosure above.</small></p>
-      `,
-      motor: `
-        <h2>Custom Motor Controller</h2>
-        <p>Designed a brushless DC motor controller for robotic motion using a custom PCB layout and embedded firmware.</p>
-        <ul>
-          <li>MCU: STM32G4</li>
-          <li>Control Algorithm: FOC (Field-Oriented Control)</li>
-          <li>Communication: CAN bus</li>
-          <li>Power Stage: 3-phase inverter</li>
-        </ul>
-      `
-    };
-
-    const cards = document.querySelectorAll('.project-card');
-    const overlay = document.getElementById('projectOverlay');
-    const detail = document.getElementById('projectDetail');
-
-    cards.forEach(card => {
-      card.addEventListener('click', () => {
-        const id = card.dataset.project;
-        detail.innerHTML = projectData[id];
-        overlay.style.display = 'flex';
-      });
-    });
-
-    function closeOverlay() {
-      overlay.style.display = 'none';
-      detail.innerHTML = '';
-    }
-  </script>
 </body>
 </html>
